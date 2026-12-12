@@ -2,7 +2,7 @@
 
 # Network Diagnostic and Tool Package
 
-This project is a network diagnostic tool prepared for the CEN322 Network Programming course. It combines Python socket programming, machine information retrieval, Echo test, SNTP time query, local chat, socket settings, and error management features into a single graphical user interface.
+This project is a network diagnostic tool prepared for the CEN437 Network Programming course. It combines Python socket programming, machine information retrieval, Echo test, SNTP time query, local chat, socket settings, and error management features into a single graphical user interface.
 
 ## Project Goals
 
@@ -129,7 +129,7 @@ All messages sent and received in the Chat module are recorded in the `chat_log.
 
 # Ağ Tanılama ve Araç Paketi
 
-Bu proje, CEN322 Ağ Programlama dersi için hazırlanmış bir ağ tanılama aracıdır. Python soket programlama, makine bilgisi alma, Echo testi, SNTP zaman sorgulama, yerel sohbet, soket ayarları ve hata yönetimi özelliklerini tek bir grafiksel kullanıcı arayüzünde birleştirir.
+Bu proje, CEN437 Ağ Programlama dersi için hazırlanmış bir ağ tanılama aracıdır. Python soket programlama, makine bilgisi alma, Echo testi, SNTP zaman sorgulama, yerel sohbet, soket ayarları ve hata yönetimi özelliklerini tek bir grafiksel kullanıcı arayüzünde birleştirir.
 
 ## Proje Amaçları
 
